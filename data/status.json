@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-11-28T03:31:52Z",
+  "run_time": "2026-11-28T20:18:54Z",
   "run_date": "2026-11-28",
   "first_run_date": "2026-11-17",
   "days_with_success": 12,
-  "open": 4139,
+  "open": 4137,
   "open_in_role": 472,
   "new_today": 0,
-  "removed_today": 0,
+  "removed_today": 2,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1340,
+      "count": 1339,
       "search_term": "wealth",
       "error": ""
     },
@@ -130,7 +130,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 53,
+      "count": 52,
       "search_term": "",
       "error": ""
     },

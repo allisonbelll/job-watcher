@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "run_time": "2026-11-28T03:31:52Z",
+  "run_time": "2026-11-28T20:18:54Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1340,
+      "count": 1339,
       "search_term": "wealth",
       "error": ""
     },
@@ -124,7 +124,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 53,
+      "count": 52,
       "search_term": "",
       "error": ""
     },
