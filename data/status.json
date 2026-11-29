@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-11-28T20:18:54Z",
-  "run_date": "2026-11-28",
+  "run_time": "2026-11-29T02:38:30Z",
+  "run_date": "2026-11-29",
   "first_run_date": "2026-11-17",
-  "days_with_success": 12,
+  "days_with_success": 13,
   "open": 4137,
   "open_in_role": 472,
-  "new_today": 0,
-  "removed_today": 2,
+  "new_today": 1,
+  "removed_today": 1,
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -121,7 +121,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 256,
+      "count": 257,
       "search_term": "",
       "error": ""
     },
@@ -130,7 +130,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 52,
+      "count": 51,
       "search_term": "",
       "error": ""
     },
