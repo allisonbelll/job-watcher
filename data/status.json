@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-11-29T02:38:30Z",
+  "run_time": "2026-11-29T20:41:04Z",
   "run_date": "2026-11-29",
   "first_run_date": "2026-11-17",
   "days_with_success": 13,
-  "open": 4137,
+  "open": 4133,
   "open_in_role": 472,
   "new_today": 1,
-  "removed_today": 1,
+  "removed_today": 5,
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -157,7 +157,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 266,
+      "count": 262,
       "search_term": "",
       "error": ""
     },
