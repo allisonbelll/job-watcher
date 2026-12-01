@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-01",
+  "run_time": "2026-12-01T02:34:43Z",
+  "sources": [
+    {
+      "name": "jpmorgan-chase",
+      "employer": "JPMorgan Chase",
+      "ats": "oracle",
+      "ok": true,
+      "count": 1316,
+      "search_term": "wealth",
+      "error": ""
+    },
+    {
+      "name": "robinhood",
+      "employer": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 163,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "betterment",
+      "employer": "Betterment",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 22,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "sofi",
+      "employer": "SoFi",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 61,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "altruist",
+      "employer": "Altruist",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 62,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "addepar",
+      "employer": "Addepar",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 119,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "carta",
+      "employer": "Carta",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 82,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "bridgewater",
+      "employer": "Bridgewater Associates",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 15,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "aqr",
+      "employer": "AQR Capital Management",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 43,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "point72",
+      "employer": "Point72",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 202,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "affirm",
+      "employer": "Affirm",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 216,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "chime",
+      "employer": "Chime",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 78,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "coinbase",
+      "employer": "Coinbase",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 253,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "galaxy-digital",
+      "employer": "Galaxy Digital",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 50,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "upstart",
+      "employer": "Upstart",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 71,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "mercury",
+      "employer": "Mercury",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 66,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "brex",
+      "employer": "Brex",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 271,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "jane-street",
+      "employer": "Jane Street",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 219,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "drw",
+      "employer": "DRW",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 146,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "imc",
+      "employer": "IMC Trading",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 148,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "jump-trading",
+      "employer": "Jump Trading",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 82,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "ramp",
+      "employer": "Ramp",
+      "ats": "ashby",
+      "ok": true,
+      "count": 181,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "plaid",
+      "employer": "Plaid",
+      "ats": "ashby",
+      "ok": true,
+      "count": 143,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "wealthsimple",
+      "employer": "Wealthsimple",
+      "ats": "ashby",
+      "ok": true,
+      "count": 35,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "kalshi",
+      "employer": "Kalshi",
+      "ats": "ashby",
+      "ok": true,
+      "count": 43,
+      "search_term": "",
+      "error": ""
+    },
+    {
+      "name": "wealthfront",
+      "employer": "Wealthfront",
+      "ats": "lever",
+      "ok": true,
+      "count": 18,
+      "search_term": "",
+      "error": ""
+    }
+  ]
+}
