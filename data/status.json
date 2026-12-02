@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-02T10:59:21Z",
+  "run_time": "2026-12-02T17:02:15Z",
   "run_date": "2026-12-02",
   "first_run_date": "2026-11-17",
   "days_with_success": 16,
-  "open": 4125,
-  "open_in_role": 456,
-  "new_today": 72,
-  "removed_today": 77,
+  "open": 4121,
+  "open_in_role": 458,
+  "new_today": 86,
+  "removed_today": 97,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1315,
+      "count": 1310,
       "search_term": "wealth",
       "error": ""
     },
@@ -40,7 +40,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 61,
+      "count": 59,
       "search_term": "",
       "error": ""
     },
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 118,
+      "count": 117,
       "search_term": "",
       "error": ""
     },
@@ -67,7 +67,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 80,
+      "count": 81,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 215,
       "search_term": "",
       "error": ""
     },
@@ -112,7 +112,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 79,
+      "count": 78,
       "search_term": "",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 66,
+      "count": 67,
       "search_term": "",
       "error": ""
     },
@@ -157,7 +157,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 271,
+      "count": 276,
       "search_term": "",
       "error": ""
     },
@@ -166,7 +166,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 219,
+      "count": 220,
       "search_term": "",
       "error": ""
     },
@@ -220,7 +220,7 @@
       "employer": "Wealthsimple",
       "ats": "ashby",
       "ok": true,
-      "count": 33,
+      "count": 32,
       "search_term": "",
       "error": ""
     },
