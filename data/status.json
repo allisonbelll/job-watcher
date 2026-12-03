@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-02T17:02:15Z",
-  "run_date": "2026-12-02",
+  "run_time": "2026-12-03T15:08:21Z",
+  "run_date": "2026-12-03",
   "first_run_date": "2026-11-17",
-  "days_with_success": 16,
-  "open": 4121,
-  "open_in_role": 458,
-  "new_today": 86,
-  "removed_today": 97,
+  "days_with_success": 17,
+  "open": 4118,
+  "open_in_role": 463,
+  "new_today": 40,
+  "removed_today": 49,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1310,
+      "count": 1316,
       "search_term": "wealth",
       "error": ""
     },
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 178,
+      "count": 180,
       "search_term": "",
       "error": ""
     },
@@ -40,7 +40,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 59,
+      "count": 58,
       "search_term": "",
       "error": ""
     },
@@ -49,7 +49,7 @@
       "employer": "Altruist",
       "ats": "greenhouse",
       "ok": true,
-      "count": 62,
+      "count": 61,
       "search_term": "",
       "error": ""
     },
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 117,
+      "count": 115,
       "search_term": "",
       "error": ""
     },
@@ -76,7 +76,7 @@
       "employer": "Bridgewater Associates",
       "ats": "greenhouse",
       "ok": true,
-      "count": 15,
+      "count": 17,
       "search_term": "",
       "error": ""
     },
@@ -85,7 +85,7 @@
       "employer": "AQR Capital Management",
       "ats": "greenhouse",
       "ok": true,
-      "count": 44,
+      "count": 43,
       "search_term": "",
       "error": ""
     },
@@ -94,7 +94,7 @@
       "employer": "Point72",
       "ats": "greenhouse",
       "ok": true,
-      "count": 203,
+      "count": 204,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 215,
+      "count": 217,
       "search_term": "",
       "error": ""
     },
@@ -112,7 +112,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 78,
+      "count": 76,
       "search_term": "",
       "error": ""
     },
@@ -121,7 +121,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 260,
+      "count": 258,
       "search_term": "",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 67,
+      "count": 68,
       "search_term": "",
       "error": ""
     },
@@ -157,7 +157,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 276,
+      "count": 274,
       "search_term": "",
       "error": ""
     },
@@ -166,7 +166,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 220,
+      "count": 221,
       "search_term": "",
       "error": ""
     },
@@ -175,7 +175,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 147,
+      "count": 148,
       "search_term": "",
       "error": ""
     },
@@ -202,7 +202,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 181,
+      "count": 175,
       "search_term": "",
       "error": ""
     },
@@ -211,7 +211,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 142,
+      "count": 141,
       "search_term": "",
       "error": ""
     },
@@ -238,7 +238,7 @@
       "employer": "Wealthfront",
       "ats": "lever",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "search_term": "",
       "error": ""
     }
