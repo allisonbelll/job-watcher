@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
-  "run_time": "2026-12-05T03:05:38Z",
+  "run_time": "2026-12-05T20:41:29Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1322,
+      "count": 1320,
       "search_term": "wealth",
       "error": ""
     },
@@ -16,7 +16,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 182,
+      "count": 181,
       "search_term": "",
       "error": ""
     },
@@ -151,7 +151,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 262,
+      "count": 260,
       "search_term": "",
       "error": ""
     },
