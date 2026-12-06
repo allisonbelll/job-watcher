@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-05T20:41:29Z",
-  "run_date": "2026-12-05",
+  "run_time": "2026-12-06T02:45:36Z",
+  "run_date": "2026-12-06",
   "first_run_date": "2026-11-17",
-  "days_with_success": 19,
-  "open": 4128,
+  "days_with_success": 20,
+  "open": 4126,
   "open_in_role": 467,
-  "new_today": 15,
-  "removed_today": 11,
+  "new_today": 0,
+  "removed_today": 2,
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 181,
+      "count": 179,
       "search_term": "",
       "error": ""
     },
