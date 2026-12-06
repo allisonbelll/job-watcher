@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-06T02:45:36Z",
+  "run_time": "2026-12-06T20:42:21Z",
   "run_date": "2026-12-06",
   "first_run_date": "2026-11-17",
   "days_with_success": 20,
-  "open": 4126,
+  "open": 4127,
   "open_in_role": 467,
-  "new_today": 0,
+  "new_today": 1,
   "removed_today": 2,
   "sources": [
     {
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 115,
+      "count": 116,
       "search_term": "",
       "error": ""
     },

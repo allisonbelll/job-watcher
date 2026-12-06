@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "run_time": "2026-12-06T02:45:36Z",
+  "run_time": "2026-12-06T20:42:21Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -52,7 +52,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 115,
+      "count": 116,
       "search_term": "",
       "error": ""
     },
