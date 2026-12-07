@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-06T20:42:21Z",
-  "run_date": "2026-12-06",
+  "run_time": "2026-12-07T02:53:41Z",
+  "run_date": "2026-12-07",
   "first_run_date": "2026-11-17",
-  "days_with_success": 20,
-  "open": 4127,
+  "days_with_success": 21,
+  "open": 4126,
   "open_in_role": 467,
-  "new_today": 1,
-  "removed_today": 2,
+  "new_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1320,
+      "count": 1319,
       "search_term": "wealth",
       "error": ""
     },
