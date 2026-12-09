@@ -1,28 +1,28 @@
 {
-  "run_time": "2026-12-08T23:38:33Z",
-  "run_date": "2026-12-08",
+  "run_time": "2026-12-09T06:09:41Z",
+  "run_date": "2026-12-09",
   "first_run_date": "2026-11-17",
-  "days_with_success": 22,
-  "open": 4106,
+  "days_with_success": 23,
+  "open": 4102,
   "open_in_role": 458,
-  "new_today": 122,
-  "removed_today": 153,
+  "new_today": 1,
+  "removed_today": 6,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
-      "ok": true,
-      "count": 1316,
-      "search_term": "wealth",
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "search_term": "",
+      "error": "SourceError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,limit=100,offset=0,sortBy=POSTING_DATES_DESC"
     },
     {
       "name": "robinhood",
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 179,
+      "count": 180,
       "search_term": "",
       "error": ""
     },
@@ -49,7 +49,7 @@
       "employer": "Altruist",
       "ats": "greenhouse",
       "ok": true,
-      "count": 58,
+      "count": 57,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 225,
+      "count": 224,
       "search_term": "",
       "error": ""
     },
@@ -211,7 +211,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 141,
+      "count": 139,
       "search_term": "",
       "error": ""
     },
@@ -238,7 +238,7 @@
       "employer": "Wealthfront",
       "ats": "lever",
       "ok": true,
-      "count": 17,
+      "count": 16,
       "search_term": "",
       "error": ""
     }
