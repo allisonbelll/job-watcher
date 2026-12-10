@@ -1,13 +1,13 @@
 {
   "date": "2026-12-10",
-  "run_time": "2026-12-10T03:19:29Z",
+  "run_time": "2026-12-10T09:58:16Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1311,
+      "count": 1314,
       "search_term": "wealth",
       "error": ""
     },
@@ -52,7 +52,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 114,
+      "count": 108,
       "search_term": "",
       "error": ""
     },
@@ -61,7 +61,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 67,
+      "count": 68,
       "search_term": "",
       "error": ""
     },
@@ -97,7 +97,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 225,
+      "count": 226,
       "search_term": "",
       "error": ""
     },
@@ -115,7 +115,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 253,
+      "count": 254,
       "search_term": "",
       "error": ""
     },
@@ -178,7 +178,7 @@
       "employer": "IMC Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 139,
+      "count": 140,
       "search_term": "",
       "error": ""
     },
@@ -205,7 +205,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 138,
+      "count": 139,
       "search_term": "",
       "error": ""
     },
