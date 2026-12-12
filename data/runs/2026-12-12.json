@@ -1,13 +1,13 @@
 {
   "date": "2026-12-12",
-  "run_time": "2026-12-12T05:58:21Z",
+  "run_time": "2026-12-12T11:30:29Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1289,
+      "count": 1287,
       "search_term": "wealth",
       "error": ""
     },
