@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-11T11:10:10Z",
-  "run_date": "2026-12-11",
+  "run_time": "2026-12-12T05:58:21Z",
+  "run_date": "2026-12-12",
   "first_run_date": "2026-11-17",
-  "days_with_success": 25,
-  "open": 4065,
-  "open_in_role": 456,
-  "new_today": 40,
-  "removed_today": 72,
+  "days_with_success": 26,
+  "open": 4043,
+  "open_in_role": 453,
+  "new_today": 43,
+  "removed_today": 67,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1301,
+      "count": 1289,
       "search_term": "wealth",
       "error": ""
     },
@@ -40,7 +40,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 58,
+      "count": 60,
       "search_term": "",
       "error": ""
     },
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 109,
+      "count": 110,
       "search_term": "",
       "error": ""
     },
@@ -67,7 +67,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 67,
+      "count": 64,
       "search_term": "",
       "error": ""
     },
@@ -76,7 +76,7 @@
       "employer": "Bridgewater Associates",
       "ats": "greenhouse",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "search_term": "",
       "error": ""
     },
@@ -85,7 +85,7 @@
       "employer": "AQR Capital Management",
       "ats": "greenhouse",
       "ok": true,
-      "count": 55,
+      "count": 49,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 219,
+      "count": 222,
       "search_term": "",
       "error": ""
     },
@@ -112,7 +112,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 75,
+      "count": 74,
       "search_term": "",
       "error": ""
     },
@@ -121,7 +121,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 250,
+      "count": 243,
       "search_term": "",
       "error": ""
     },
@@ -130,7 +130,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 58,
+      "count": 59,
       "search_term": "",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 64,
+      "count": 65,
       "search_term": "",
       "error": ""
     },
@@ -157,7 +157,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 278,
+      "count": 285,
       "search_term": "",
       "error": ""
     },
@@ -166,7 +166,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 221,
+      "count": 220,
       "search_term": "",
       "error": ""
     },
@@ -175,7 +175,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 143,
+      "count": 144,
       "search_term": "",
       "error": ""
     },
@@ -193,7 +193,7 @@
       "employer": "Jump Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 74,
+      "count": 71,
       "search_term": "",
       "error": ""
     },
@@ -211,7 +211,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 142,
+      "count": 139,
       "search_term": "",
       "error": ""
     },
@@ -220,7 +220,7 @@
       "employer": "Wealthsimple",
       "ats": "ashby",
       "ok": true,
-      "count": 23,
+      "count": 21,
       "search_term": "",
       "error": ""
     },
@@ -229,7 +229,7 @@
       "employer": "Kalshi",
       "ats": "ashby",
       "ok": true,
-      "count": 42,
+      "count": 45,
       "search_term": "",
       "error": ""
     },
@@ -238,7 +238,7 @@
       "employer": "Wealthfront",
       "ats": "lever",
       "ok": true,
-      "count": 16,
+      "count": 14,
       "search_term": "",
       "error": ""
     }
