@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-13T04:40:38Z",
+  "run_time": "2026-12-13T09:17:39Z",
   "run_date": "2026-12-13",
   "first_run_date": "2026-11-17",
   "days_with_success": 27,
-  "open": 4044,
+  "open": 4047,
   "open_in_role": 453,
-  "new_today": 2,
+  "new_today": 5,
   "removed_today": 0,
   "sources": [
     {
@@ -157,7 +157,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 285,
+      "count": 288,
       "search_term": "",
       "error": ""
     },

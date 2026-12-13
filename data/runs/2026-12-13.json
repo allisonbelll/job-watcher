@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "run_time": "2026-12-13T04:40:38Z",
+  "run_time": "2026-12-13T09:17:39Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -151,7 +151,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 285,
+      "count": 288,
       "search_term": "",
       "error": ""
     },
