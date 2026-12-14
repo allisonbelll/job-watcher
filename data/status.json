@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-14T03:51:40Z",
+  "run_time": "2026-12-14T09:41:54Z",
   "run_date": "2026-12-14",
   "first_run_date": "2026-11-17",
   "days_with_success": 28,
-  "open": 4039,
+  "open": 4037,
   "open_in_role": 453,
-  "new_today": 3,
-  "removed_today": 11,
+  "new_today": 5,
+  "removed_today": 17,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1288,
+      "count": 1286,
       "search_term": "wealth",
       "error": ""
     },
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 110,
+      "count": 108,
       "search_term": "",
       "error": ""
     },
@@ -175,7 +175,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 144,
+      "count": 145,
       "search_term": "",
       "error": ""
     },
@@ -184,7 +184,7 @@
       "employer": "IMC Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 139,
+      "count": 140,
       "search_term": "",
       "error": ""
     },
