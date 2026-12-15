@@ -1,13 +1,13 @@
 {
   "date": "2026-12-15",
-  "run_time": "2026-12-15T10:09:43Z",
+  "run_time": "2026-12-15T15:43:55Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1291,
+      "count": 1299,
       "search_term": "wealth",
       "error": ""
     },
@@ -34,7 +34,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 62,
+      "count": 60,
       "search_term": "",
       "error": ""
     },
@@ -88,7 +88,7 @@
       "employer": "Point72",
       "ats": "greenhouse",
       "ok": true,
-      "count": 197,
+      "count": 198,
       "search_term": "",
       "error": ""
     },
@@ -97,7 +97,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 218,
+      "count": 216,
       "search_term": "",
       "error": ""
     },
@@ -133,7 +133,7 @@
       "employer": "Upstart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 67,
+      "count": 66,
       "search_term": "",
       "error": ""
     },
@@ -142,7 +142,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 64,
+      "count": 65,
       "search_term": "",
       "error": ""
     },
@@ -187,7 +187,7 @@
       "employer": "Jump Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 63,
+      "count": 60,
       "search_term": "",
       "error": ""
     },
@@ -196,7 +196,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 187,
+      "count": 185,
       "search_term": "",
       "error": ""
     },
@@ -205,7 +205,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 135,
+      "count": 134,
       "search_term": "",
       "error": ""
     },
@@ -214,7 +214,7 @@
       "employer": "Wealthsimple",
       "ats": "ashby",
       "ok": true,
-      "count": 22,
+      "count": 21,
       "search_term": "",
       "error": ""
     },
