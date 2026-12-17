@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "run_time": "2026-12-17T01:55:34Z",
+  "run_time": "2026-12-17T17:57:43Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -52,7 +52,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 108,
+      "count": 107,
       "search_term": "",
       "error": ""
     },
@@ -88,7 +88,7 @@
       "employer": "Point72",
       "ats": "greenhouse",
       "ok": true,
-      "count": 197,
+      "count": 199,
       "search_term": "",
       "error": ""
     },
@@ -97,7 +97,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 218,
+      "count": 216,
       "search_term": "",
       "error": ""
     },
@@ -124,7 +124,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 61,
+      "count": 60,
       "search_term": "",
       "error": ""
     },
@@ -133,7 +133,7 @@
       "employer": "Upstart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 66,
+      "count": 63,
       "search_term": "",
       "error": ""
     },
@@ -142,7 +142,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 65,
+      "count": 64,
       "search_term": "",
       "error": ""
     },
@@ -160,7 +160,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 216,
       "search_term": "",
       "error": ""
     },
@@ -169,7 +169,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 143,
+      "count": 142,
       "search_term": "",
       "error": ""
     },
@@ -178,7 +178,7 @@
       "employer": "IMC Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 138,
+      "count": 136,
       "search_term": "",
       "error": ""
     },
@@ -187,7 +187,7 @@
       "employer": "Jump Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 58,
+      "count": 57,
       "search_term": "",
       "error": ""
     },
@@ -196,7 +196,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 185,
+      "count": 183,
       "search_term": "",
       "error": ""
     },
