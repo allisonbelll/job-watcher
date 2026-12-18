@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-17T17:57:43Z",
-  "run_date": "2026-12-17",
+  "run_time": "2026-12-18T00:59:49Z",
+  "run_date": "2026-12-18",
   "first_run_date": "2026-11-17",
-  "days_with_success": 31,
-  "open": 3999,
+  "days_with_success": 32,
+  "open": 3994,
   "open_in_role": 457,
-  "new_today": 33,
-  "removed_today": 28,
+  "new_today": 20,
+  "removed_today": 26,
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 212,
+      "count": 214,
       "search_term": "",
       "error": ""
     },
@@ -40,7 +40,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 64,
+      "count": 67,
       "search_term": "",
       "error": ""
     },
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 107,
+      "count": 106,
       "search_term": "",
       "error": ""
     },
@@ -67,7 +67,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 63,
+      "count": 62,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 216,
+      "count": 215,
       "search_term": "",
       "error": ""
     },
@@ -121,7 +121,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 225,
+      "count": 223,
       "search_term": "",
       "error": ""
     },
@@ -130,7 +130,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 60,
+      "count": 61,
       "search_term": "",
       "error": ""
     },
@@ -139,7 +139,7 @@
       "employer": "Upstart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 63,
+      "count": 59,
       "search_term": "",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 64,
+      "count": 62,
       "search_term": "",
       "error": ""
     },
@@ -166,7 +166,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 216,
+      "count": 215,
       "search_term": "",
       "error": ""
     },
@@ -193,7 +193,7 @@
       "employer": "Jump Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 57,
+      "count": 58,
       "search_term": "",
       "error": ""
     },
