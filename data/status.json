@@ -1,21 +1,21 @@
 {
-  "run_time": "2026-12-19T00:54:15Z",
+  "run_time": "2026-12-19T17:11:48Z",
   "run_date": "2026-12-19",
   "first_run_date": "2026-11-17",
   "days_with_success": 33,
-  "open": 3993,
-  "open_in_role": 457,
-  "new_today": 27,
-  "removed_today": 27,
+  "open": 4014,
+  "open_in_role": 451,
+  "new_today": 125,
+  "removed_today": 109,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
-      "ok": false,
-      "count": 0,
-      "search_term": "",
-      "error": "SourceError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,limit=100,offset=0,sortBy=POSTING_DATES_DESC"
+      "ok": true,
+      "count": 1321,
+      "search_term": "wealth",
+      "error": ""
     },
     {
       "name": "robinhood",
@@ -67,7 +67,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 63,
+      "count": 62,
       "search_term": "",
       "error": ""
     },
@@ -112,7 +112,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 79,
+      "count": 76,
       "search_term": "",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 61,
+      "count": 60,
       "search_term": "",
       "error": ""
     },
@@ -202,7 +202,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 179,
+      "count": 183,
       "search_term": "",
       "error": ""
     },
