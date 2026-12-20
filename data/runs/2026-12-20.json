@@ -1,13 +1,13 @@
 {
   "date": "2026-12-20",
-  "run_time": "2026-12-20T00:01:29Z",
+  "run_time": "2026-12-20T17:24:56Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1319,
+      "count": 1318,
       "search_term": "wealth",
       "error": ""
     },
@@ -151,7 +151,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 283,
+      "count": 278,
       "search_term": "",
       "error": ""
     },
