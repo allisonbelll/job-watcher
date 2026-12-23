@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-22T19:27:31Z",
-  "run_date": "2026-12-22",
+  "run_time": "2026-12-23T01:45:25Z",
+  "run_date": "2026-12-23",
   "first_run_date": "2026-11-17",
-  "days_with_success": 36,
-  "open": 3995,
+  "days_with_success": 37,
+  "open": 3989,
   "open_in_role": 451,
-  "new_today": 51,
-  "removed_today": 62,
+  "new_today": 25,
+  "removed_today": 33,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1316,
+      "count": 1321,
       "search_term": "wealth",
       "error": ""
     },
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 218,
+      "count": 219,
       "search_term": "",
       "error": ""
     },
@@ -31,7 +31,7 @@
       "employer": "Betterment",
       "ats": "greenhouse",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "search_term": "",
       "error": ""
     },
@@ -40,7 +40,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 71,
+      "count": 73,
       "search_term": "",
       "error": ""
     },
@@ -49,7 +49,7 @@
       "employer": "Altruist",
       "ats": "greenhouse",
       "ok": true,
-      "count": 48,
+      "count": 49,
       "search_term": "",
       "error": ""
     },
@@ -58,7 +58,7 @@
       "employer": "Addepar",
       "ats": "greenhouse",
       "ok": true,
-      "count": 104,
+      "count": 106,
       "search_term": "",
       "error": ""
     },
@@ -67,7 +67,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 63,
+      "count": 62,
       "search_term": "",
       "error": ""
     },
@@ -76,7 +76,7 @@
       "employer": "Bridgewater Associates",
       "ats": "greenhouse",
       "ok": true,
-      "count": 15,
+      "count": 13,
       "search_term": "",
       "error": ""
     },
@@ -85,7 +85,7 @@
       "employer": "AQR Capital Management",
       "ats": "greenhouse",
       "ok": true,
-      "count": 44,
+      "count": 43,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 211,
+      "count": 209,
       "search_term": "",
       "error": ""
     },
@@ -112,7 +112,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 77,
+      "count": 75,
       "search_term": "",
       "error": ""
     },
@@ -139,7 +139,7 @@
       "employer": "Upstart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 57,
+      "count": 56,
       "search_term": "",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "employer": "Mercury",
       "ats": "greenhouse",
       "ok": true,
-      "count": 57,
+      "count": 56,
       "search_term": "",
       "error": ""
     },
@@ -157,7 +157,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 282,
+      "count": 279,
       "search_term": "",
       "error": ""
     },
@@ -175,7 +175,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 140,
+      "count": 138,
       "search_term": "",
       "error": ""
     },
@@ -184,7 +184,7 @@
       "employer": "IMC Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 142,
+      "count": 143,
       "search_term": "",
       "error": ""
     },
@@ -193,7 +193,7 @@
       "employer": "Jump Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 57,
+      "count": 56,
       "search_term": "",
       "error": ""
     },
@@ -202,7 +202,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 180,
+      "count": 181,
       "search_term": "",
       "error": ""
     },
@@ -220,7 +220,7 @@
       "employer": "Wealthsimple",
       "ats": "ashby",
       "ok": true,
-      "count": 25,
+      "count": 24,
       "search_term": "",
       "error": ""
     },
@@ -229,7 +229,7 @@
       "employer": "Kalshi",
       "ats": "ashby",
       "ok": true,
-      "count": 42,
+      "count": 41,
       "search_term": "",
       "error": ""
     },
