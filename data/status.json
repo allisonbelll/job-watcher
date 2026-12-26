@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-25T18:50:01Z",
-  "run_date": "2026-12-25",
+  "run_time": "2026-12-26T01:46:18Z",
+  "run_date": "2026-12-26",
   "first_run_date": "2026-11-17",
-  "days_with_success": 39,
+  "days_with_success": 40,
   "open": 3957,
   "open_in_role": 451,
-  "new_today": 3,
-  "removed_today": 1,
+  "new_today": 0,
+  "removed_today": 0,
   "sources": [
     {
       "name": "jpmorgan-chase",
