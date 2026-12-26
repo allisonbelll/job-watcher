@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "run_time": "2026-12-26T01:46:18Z",
+  "run_time": "2026-12-26T17:44:35Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
@@ -16,7 +16,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "search_term": "",
       "error": ""
     },
