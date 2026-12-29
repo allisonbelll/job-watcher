@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-28T22:42:11Z",
-  "run_date": "2026-12-28",
+  "run_time": "2026-12-29T04:00:41Z",
+  "run_date": "2026-12-29",
   "first_run_date": "2026-11-17",
-  "days_with_success": 42,
+  "days_with_success": 43,
   "open": 3924,
   "open_in_role": 437,
-  "new_today": 28,
-  "removed_today": 62,
+  "new_today": 3,
+  "removed_today": 3,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1286,
+      "count": 1287,
       "search_term": "wealth",
       "error": ""
     },
@@ -121,7 +121,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 213,
+      "count": 211,
       "search_term": "",
       "error": ""
     },
@@ -184,7 +184,7 @@
       "employer": "IMC Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 139,
+      "count": 140,
       "search_term": "",
       "error": ""
     },
