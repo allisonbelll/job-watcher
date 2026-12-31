@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-30T19:43:21Z",
-  "run_date": "2026-12-30",
+  "run_time": "2026-12-31T01:57:03Z",
+  "run_date": "2026-12-31",
   "first_run_date": "2026-11-17",
-  "days_with_success": 44,
-  "open": 3926,
-  "open_in_role": 432,
-  "new_today": 19,
-  "removed_today": 24,
+  "days_with_success": 45,
+  "open": 3931,
+  "open_in_role": 437,
+  "new_today": 15,
+  "removed_today": 10,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1283,
+      "count": 1289,
       "search_term": "wealth",
       "error": ""
     },
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 216,
+      "count": 217,
       "search_term": "",
       "error": ""
     },
@@ -130,7 +130,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 58,
+      "count": 57,
       "search_term": "",
       "error": ""
     },
@@ -166,7 +166,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 212,
+      "count": 213,
       "search_term": "",
       "error": ""
     },
@@ -175,7 +175,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 138,
+      "count": 137,
       "search_term": "",
       "error": ""
     },
@@ -184,7 +184,7 @@
       "employer": "IMC Trading",
       "ats": "greenhouse",
       "ok": true,
-      "count": 142,
+      "count": 141,
       "search_term": "",
       "error": ""
     },
@@ -202,7 +202,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 176,
+      "count": 175,
       "search_term": "",
       "error": ""
     },
@@ -220,7 +220,7 @@
       "employer": "Wealthsimple",
       "ats": "ashby",
       "ok": true,
-      "count": 27,
+      "count": 28,
       "search_term": "",
       "error": ""
     },
