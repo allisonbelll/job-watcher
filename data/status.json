@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-31T01:57:03Z",
+  "run_time": "2026-12-31T19:58:37Z",
   "run_date": "2026-12-31",
   "first_run_date": "2026-11-17",
   "days_with_success": 45,
-  "open": 3931,
-  "open_in_role": 437,
-  "new_today": 15,
-  "removed_today": 10,
+  "open": 3904,
+  "open_in_role": 427,
+  "new_today": 19,
+  "removed_today": 42,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1289,
+      "count": 1266,
       "search_term": "wealth",
       "error": ""
     },
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 215,
       "search_term": "",
       "error": ""
     },
@@ -49,7 +49,7 @@
       "employer": "Altruist",
       "ats": "greenhouse",
       "ok": true,
-      "count": 53,
+      "count": 54,
       "search_term": "",
       "error": ""
     },
@@ -103,7 +103,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 195,
+      "count": 194,
       "search_term": "",
       "error": ""
     },
@@ -130,7 +130,7 @@
       "employer": "Galaxy Digital",
       "ats": "greenhouse",
       "ok": true,
-      "count": 57,
+      "count": 53,
       "search_term": "",
       "error": ""
     },
@@ -175,7 +175,7 @@
       "employer": "DRW",
       "ats": "greenhouse",
       "ok": true,
-      "count": 137,
+      "count": 139,
       "search_term": "",
       "error": ""
     },
