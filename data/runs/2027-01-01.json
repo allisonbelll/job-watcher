@@ -1,13 +1,13 @@
 {
   "date": "2027-01-01",
-  "run_time": "2027-01-01T02:09:17Z",
+  "run_time": "2027-01-01T20:02:13Z",
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1279,
+      "count": 1278,
       "search_term": "wealth",
       "error": ""
     },
@@ -16,7 +16,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 214,
+      "count": 201,
       "search_term": "",
       "error": ""
     },
