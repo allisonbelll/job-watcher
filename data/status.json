@@ -1,19 +1,19 @@
 {
-  "run_time": "2026-12-31T19:58:37Z",
-  "run_date": "2026-12-31",
+  "run_time": "2027-01-01T02:09:17Z",
+  "run_date": "2027-01-01",
   "first_run_date": "2026-11-17",
-  "days_with_success": 45,
-  "open": 3904,
-  "open_in_role": 427,
-  "new_today": 19,
-  "removed_today": 42,
+  "days_with_success": 46,
+  "open": 3916,
+  "open_in_role": 439,
+  "new_today": 13,
+  "removed_today": 1,
   "sources": [
     {
       "name": "jpmorgan-chase",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 1266,
+      "count": 1279,
       "search_term": "wealth",
       "error": ""
     },
@@ -22,7 +22,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 215,
+      "count": 214,
       "search_term": "",
       "error": ""
     },
